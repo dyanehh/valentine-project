@@ -1,0 +1,68 @@
+body {
+  background: #fff3e0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: 'Poppins', sans-serif;
+}
+
+.card {
+  width: 320px;
+}
+  background: white;
+  padding: 20px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.card img {
+  width: 200px;
+}
+
+h1 {
+  color: #ff6f00;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+.buttons button {
+  padding: 10px 20px;
+  margin: 10px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#yes {
+  background: #ff9800;
+  color: white;
+  position: relative;
+  z-index: 10;
+}
+
+#no {
+  background: #ccc;
+  z-index: 1;
+}
+.popup {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #ff9800;
+  color: rgb(17, 16, 16);
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  z-index: 1000;
+}
+
+.hidden {
+  display: none;
+}
